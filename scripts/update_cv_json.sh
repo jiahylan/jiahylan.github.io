@@ -9,7 +9,6 @@ BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # Define file paths
 CV_MARKDOWN="$BASE_DIR/_pages/cv.md"
 CV_JSON="$BASE_DIR/_data/cv.json"
-CONFIG_FILE="$BASE_DIR/_config.yml"
 
 # Check if the Python script exists
 PYTHON_SCRIPT="$BASE_DIR/scripts/cv_markdown_to_json.py"
@@ -26,7 +25,7 @@ fi
 
 # Run the Python script to convert markdown to JSON
 echo "Converting markdown CV to JSON..."
-python3 "$PYTHON_SCRIPT" --input "$CV_MARKDOWN" --output "$CV_JSON" --config "$CONFIG_FILE"
+python3 "$PYTHON_SCRIPT" --input "$CV_MARKDOWN" --output "$CV_JSON"
 
 # Check if the conversion was successful
 if [ $? -eq 0 ]; then

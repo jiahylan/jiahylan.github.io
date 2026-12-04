@@ -1,8 +1,6 @@
 # Academic Pages
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
-
 # Getting Started
 
 1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
@@ -11,7 +9,7 @@
 1. Set site-wide configuration and add your content.
 1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
 1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+1. (Optional) Use the Jupyter notebooks or Python scripts in `markdown_generator` to generate publication Markdown files from a TSV file or BibTeX data.
 
 See more info at https://academicpages.github.io/
 

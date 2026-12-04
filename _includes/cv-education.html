@@ -1,0 +1,31 @@
+<ul class="cv-list cv-education" role="list">
+  {% for education in include.entries %}
+  <li class="cv-item">
+    <div class="cv-item-header">
+      <div class="cv-item-title">
+        {% if education.studyType.size > 0 %}{{ education.studyType | escape }} in {% endif %}{{ education.area | escape }}
+      </div>
+      <div class="cv-item-date">
+        {% if education.startDate.size > 0 %}{{ education.startDate | escape }} – {% endif %}{{ education.endDate | escape }}
+      </div>
+    </div>
+    <div class="cv-item-content">
+      <div class="cv-item-subtitle">
+        {{ education.institution | escape }}{% if education.school %} · {{ education.school | escape }}{% endif %}
+      </div>
+      {% if education.note %}
+      <div>{{ education.note | escape }}</div>
+      {% endif %}
+      {% if education.advisor %}
+      <div>Advisor: <a href="{{ education.advisor.url | escape }}">Prof. {{ education.advisor.name | escape }}</a></div>
+      {% endif %}
+      {% if education.gpa %}
+      <div>GPA: {{ education.gpa | escape }}</div>
+      {% endif %}
+      {% if education.courses.size > 0 %}
+      <div><strong>Courses:</strong> {{ education.courses | join: ", " | escape }}</div>
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>

@@ -106,6 +106,27 @@
   margin-bottom: 0.5rem;
 }
 
+.cv-education {
+  padding-left: 0;
+
+  .cv-item-header {
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.15rem 1rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .cv-item-date {
+    font-size: 0.9em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .cv-item-subtitle {
+    margin-bottom: 0;
+  }
+}
+
 .cv-item-summary {
   margin-bottom: 0.5rem;
 }
